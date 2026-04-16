@@ -78,9 +78,9 @@ export default {
         sm: "calc(var(--radius) - 4px)",
       },
       boxShadow: {
-        xs: "0 1px 2px 0 rgba(0,0,0,0.05)",
-        elevated: "0 12px 24px rgba(0, 0, 0, 0.08), 0 4px 8px rgba(0, 0, 0, 0.04)",
-        card: "0 4px 12px rgba(0, 0, 0, 0.05), 0 2px 4px rgba(0, 0, 0, 0.02)",
+        xs: "0 1px 2px 0 rgba(0,102,205,0.05)",
+        elevated: "0 12px 24px rgba(0, 102, 205, 0.1), 0 4px 8px rgba(0, 102, 205, 0.06)",
+        card: "0 4px 12px rgba(0, 102, 205, 0.07), 0 2px 4px rgba(0, 102, 205, 0.03)",
       },
       keyframes: {
         "accordion-down": {

@@ -9,87 +9,107 @@
     --font-mono: "JetBrains Mono", monospace;
     --radius: 0.75rem;
 
-    --background: 0.97 0 0;
-    --foreground: 0.12 0 0;
-    --card: 0.98 0 0;
-    --card-foreground: 0.12 0 0;
-    --popover: 0.98 0 0;
-    --popover-foreground: 0.12 0 0;
+    /* Light mode — core surfaces */
+    --background: 0.975 0.003 255;
+    --foreground: 0.13 0.01 255;
+    --card: 1 0 0;
+    --card-foreground: 0.13 0.01 255;
+    --popover: 1 0 0;
+    --popover-foreground: 0.13 0.01 255;
 
-    --primary: 0.3 0.08 265;
-    --primary-foreground: 0.98 0 0;
+    /* Primary: #0066cd ≈ oklch(0.45 0.195 255) — rich corporate blue */
+    --primary: 0.45 0.195 255;
+    --primary-foreground: 1 0 0;
 
-    --secondary: 0.42 0.02 260;
-    --secondary-foreground: 0.95 0 0;
-    --muted: 0.92 0 0;
-    --muted-foreground: 0.5 0 0;
+    /* Secondary: a lighter tint of the primary blue */
+    --secondary: 0.58 0.14 255;
+    --secondary-foreground: 1 0 0;
 
-    --accent: 0.6 0.17 40;
-    --accent-foreground: 0.98 0 0;
+    /* Muted: very light blue-tinted surfaces */
+    --muted: 0.94 0.015 255;
+    --muted-foreground: 0.48 0.03 255;
 
+    /* Accent: vibrant cyan-sky to contrast/highlight against blue */
+    --accent: 0.62 0.17 210;
+    --accent-foreground: 1 0 0;
+
+    /* Destructive: red, unchanged */
     --destructive: 0.55 0.22 25;
-    --destructive-foreground: 0.98 0 0;
+    --destructive-foreground: 1 0 0;
 
-    --border: 0.88 0 0;
-    --input: 0.93 0 0;
-    --ring: 0.3 0.08 265;
+    /* Borders & inputs: subtle blue-tinted */
+    --border: 0.87 0.025 255;
+    --input: 0.92 0.02 255;
+    --ring: 0.45 0.195 255;
 
-    --chart-1: 0.6 0.17 40;
-    --chart-2: 0.3 0.08 265;
-    --chart-3: 0.72 0.1 200;
-    --chart-4: 0.55 0.15 35;
-    --chart-5: 0.42 0.06 260;
+    /* Charts */
+    --chart-1: 0.62 0.17 210;
+    --chart-2: 0.45 0.195 255;
+    --chart-3: 0.68 0.12 220;
+    --chart-4: 0.55 0.15 240;
+    --chart-5: 0.38 0.12 265;
 
-    --sidebar: 0.3 0.08 265;
-    --sidebar-foreground: 0.98 0 0;
-    --sidebar-primary: 0.6 0.17 40;
-    --sidebar-primary-foreground: 0.98 0 0;
-    --sidebar-accent: 0.95 0 0;
-    --sidebar-accent-foreground: 0.3 0.08 265;
-    --sidebar-border: 0.2 0.04 265;
-    --sidebar-ring: 0.6 0.17 40;
+    /* Sidebar */
+    --sidebar: 0.45 0.195 255;
+    --sidebar-foreground: 1 0 0;
+    --sidebar-primary: 0.62 0.17 210;
+    --sidebar-primary-foreground: 1 0 0;
+    --sidebar-accent: 0.94 0.015 255;
+    --sidebar-accent-foreground: 0.45 0.195 255;
+    --sidebar-border: 0.35 0.09 255;
+    --sidebar-ring: 0.62 0.17 210;
   }
 
   .dark {
-    --background: 0.13 0 0;
-    --foreground: 0.93 0 0;
-    --card: 0.17 0.01 265;
-    --card-foreground: 0.93 0 0;
-    --popover: 0.2 0.02 265;
-    --popover-foreground: 0.93 0 0;
+    /* Dark mode — deep blue-black surfaces */
+    --background: 0.12 0.025 255;
+    --foreground: 0.93 0.005 255;
+    --card: 0.16 0.03 255;
+    --card-foreground: 0.93 0.005 255;
+    --popover: 0.18 0.03 255;
+    --popover-foreground: 0.93 0.005 255;
 
-    --primary: 0.75 0.07 270;
-    --primary-foreground: 0.13 0 0;
+    /* Primary: brighter blue for dark backgrounds */
+    --primary: 0.62 0.2 255;
+    --primary-foreground: 0.1 0.01 255;
 
-    --secondary: 0.3 0.04 265;
-    --secondary-foreground: 0.88 0 0;
-    --muted: 0.22 0.01 265;
-    --muted-foreground: 0.6 0 0;
+    /* Secondary: mid dark blue panel */
+    --secondary: 0.25 0.07 255;
+    --secondary-foreground: 0.9 0.005 255;
 
-    --accent: 0.65 0.16 38;
-    --accent-foreground: 0.13 0 0;
+    /* Muted */
+    --muted: 0.21 0.04 255;
+    --muted-foreground: 0.6 0.02 255;
 
+    /* Accent: bright cyan for dark mode CTAs */
+    --accent: 0.68 0.18 210;
+    --accent-foreground: 0.1 0.01 255;
+
+    /* Destructive */
     --destructive: 0.65 0.19 22;
-    --destructive-foreground: 0.13 0 0;
+    --destructive-foreground: 0.1 0 0;
 
-    --border: 0.24 0.01 265;
-    --input: 0.2 0.02 265;
-    --ring: 0.65 0.16 38;
+    /* Borders & inputs */
+    --border: 0.27 0.05 255;
+    --input: 0.21 0.04 255;
+    --ring: 0.62 0.2 255;
 
-    --chart-1: 0.65 0.16 38;
-    --chart-2: 0.75 0.07 270;
-    --chart-3: 0.68 0.1 200;
-    --chart-4: 0.62 0.14 35;
-    --chart-5: 0.48 0.06 265;
+    /* Charts */
+    --chart-1: 0.68 0.18 210;
+    --chart-2: 0.62 0.2 255;
+    --chart-3: 0.7 0.12 220;
+    --chart-4: 0.58 0.15 240;
+    --chart-5: 0.45 0.1 265;
 
-    --sidebar: 0.13 0 0;
-    --sidebar-foreground: 0.93 0 0;
-    --sidebar-primary: 0.65 0.16 38;
-    --sidebar-primary-foreground: 0.13 0 0;
-    --sidebar-accent: 0.22 0.01 265;
-    --sidebar-accent-foreground: 0.88 0 0;
-    --sidebar-border: 0.24 0.01 265;
-    --sidebar-ring: 0.65 0.16 38;
+    /* Sidebar */
+    --sidebar: 0.12 0.025 255;
+    --sidebar-foreground: 0.93 0.005 255;
+    --sidebar-primary: 0.68 0.18 210;
+    --sidebar-primary-foreground: 0.1 0.01 255;
+    --sidebar-accent: 0.21 0.04 255;
+    --sidebar-accent-foreground: 0.9 0.005 255;
+    --sidebar-border: 0.27 0.05 255;
+    --sidebar-ring: 0.68 0.18 210;
   }
 
   * {
@@ -114,11 +134,13 @@
   }
 
   .shadow-elevated {
-    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08), 0 4px 8px rgba(0, 0, 0, 0.04);
+    box-shadow: 0 12px 24px rgba(0, 102, 205, 0.1), 0 4px 8px
+      rgba(0, 102, 205, 0.06);
   }
 
   .shadow-card {
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05), 0 2px 4px rgba(0, 0, 0, 0.02);
+    box-shadow: 0 4px 12px rgba(0, 102, 205, 0.07), 0 2px 4px
+      rgba(0, 102, 205, 0.03);
   }
 }
 

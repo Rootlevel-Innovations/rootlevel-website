@@ -216,7 +216,7 @@ export function Blog() {
               href="https://wa.me/917211121177?text=Hi%2C%20I%20have%20a%20question%20about%20Odoo"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-6 py-3.5 bg-green-600 text-white font-semibold text-sm rounded-lg hover:bg-green-700 transition-smooth shadow-card"
+              className="inline-flex items-center gap-2 px-6 py-3.5 bg-accent text-accent-foreground font-semibold text-sm rounded-lg hover:bg-accent/90 transition-smooth shadow-card"
               data-ocid="blog.cta_banner.whatsapp.link"
             >
               <MessageCircle className="w-4 h-4" />

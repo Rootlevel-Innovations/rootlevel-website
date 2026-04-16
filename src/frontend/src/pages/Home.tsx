@@ -194,10 +194,10 @@ export function Home() {
       >
         {/* Background grid pattern */}
         <div
-          className="absolute inset-0 pointer-events-none opacity-10"
+          className="absolute inset-0 pointer-events-none opacity-[0.07]"
           style={{
-            backgroundImage: `linear-gradient(oklch(0.98 0 0) 1px, transparent 1px),
-              linear-gradient(90deg, oklch(0.98 0 0) 1px, transparent 1px)`,
+            backgroundImage: `linear-gradient(oklch(1 0 0) 1px, transparent 1px),
+              linear-gradient(90deg, oklch(1 0 0) 1px, transparent 1px)`,
             backgroundSize: "40px 40px",
           }}
         />
